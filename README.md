@@ -21,7 +21,7 @@ Practical networking projects and lab
 documentation will be added as I progress.
 
 ## Learning Period
-January - June 2027
+January - June 2027 but I started on 28th December, 2026.
 
 ## Author
 Phidelix Abdulai
