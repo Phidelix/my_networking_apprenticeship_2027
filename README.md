@@ -1,7 +1,7 @@
 # Networking Apprenticeship 2027
 
 ## About
-Currently a student, this repository documents my practical journey
+I am Phidelix, currently a BSc IT student at Wisconsin International University College, Ghana. this repository documents my practical journey
 in computer networking and IT infrastructure.
 
 ## My Learning Objectives
